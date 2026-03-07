@@ -218,3 +218,6 @@ Integrate Bluetooth / Serial commands
 
 If you jump straight to PID without mastering this, you’ll fail. Period.
 
+NOTE: coding and basic circuit diagrams is done with AI (chatGPT,GEMINI,CLAUDIA).
+
+
